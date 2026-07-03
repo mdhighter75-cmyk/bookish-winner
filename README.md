@@ -1,22 +1,31 @@
-# AnswerFlow AI Receptionist
+# AnswerFlow AI Receptionist — Professional Front-End Build
 
-A GitHub-ready AI receptionist demo dashboard.
+A GitHub-ready dark SaaS AI Receptionist demo module.
 
-## Features
-- Professional landing/dashboard UI
-- AI receptionist web chat demo
-- Business profile setup
-- AI training notes
-- Call history
-- Lead capture
-- Billing/pricing page
-- Local browser storage
-- JSON data export
+## Included
+- Premium dark dashboard UI
+- AI Receptionist chat demo
+- Business setup wizard
+- Knowledge base
+- Lead capture CRM
+- Appointment requests
+- Call/chat history
+- Data export JSON + CSV
+- Mobile responsive layout
 
-## Deploy
-Upload this folder to GitHub, then import the repository into Vercel or Netlify.
+## Run locally
+Open `index.html` in a browser.
 
-## Files
-- `index.html`
-- `css/styles.css`
-- `js/app.js`
+## Deploy to GitHub / Vercel
+1. Create a GitHub repository.
+2. Upload all files and folders.
+3. Import the repo into Vercel.
+4. Deploy as a static site.
+
+## Next backend upgrades
+This is a front-end/demo build using localStorage. For production, connect:
+- OpenAI API for real AI responses
+- Twilio for phone calls/SMS
+- Supabase/Firebase/Postgres for database
+- Google Calendar for live scheduling
+- Auth system for business accounts
